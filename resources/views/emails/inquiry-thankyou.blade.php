@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Thank You for Your Enquiry</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f0f2f5;">
+<table width="100%" cellpadding="0" cellspacing="0" style="background-color: #f0f2f5; padding: 30px 0;">
+    <tr>
+        <td align="center">
+            <table width="600" cellpadding="0" cellspacing="0" style="background-color: #ffffff; border-radius: 8px; overflow: hidden;">
+
+                {{-- Header --}}
+                <tr style="background-color: #061244;">
+                    <td align="center" style="padding: 20px;">
+                        <img src="{{ asset(getAppLogo()) }}" alt="{{ getAppName() }}" style="height: 60px;">
+                    </td>
+                </tr>
+
+                {{-- Body --}}
+                <tr>
+                    <td style="padding: 30px;">
+                        <h2 style="color: #333333;">Hello {{ $inquiry['name'] }},</h2>
+
+                        <p style="font-size: 16px; color: #555;">
+                            Thank you for reaching out to <strong>{{ getAppName() }}</strong>! We’ve received your inquiry and our team will get back to you shortly.
+                        </p>
+
+                        <p style="font-size: 16px; color: #555;"><strong>Your Message:</strong></p>
+                        <p style="font-size: 15px; color: #444; border-left: 4px solid #061244; padding-left: 10px;">
+                            {{ $inquiry['message'] }}
+                        </p>
+
+                        <p style="margin-top: 30px; color: #333;">
+                            Thanks & Regards,<br>
+                            <strong>Team {{ getAppName() }}</strong>
+                        </p>
+                    </td>
+                </tr>
+
+                {{-- Footer --}}
+                <tr style="background-color: #061244; color: #ffffff;">
+                        <td align="center" style="padding: 30px; text-align: center;">
+
+                            {{-- ✅ White Circle Social Icons --}}
+                            <div style="margin-bottom: 25px;">
+                                <a href="#" style="margin: 0 8px;">
+                                    <img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" width="35"
+                                        alt="Facebook">
+                                </a>
+                                <a href="#" style="margin: 0 8px;">
+                                    <img src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" width="35"
+                                        alt="Twitter">
+                                </a>
+                                <a href="#" style="margin: 0 8px;">
+                                    <img src="https://img.icons8.com/ios-filled/50/ffffff/linkedin.png" width="35"
+                                        alt="LinkedIn">
+                                </a>
+                                <a href="#" style="margin: 0 8px;">
+                                    <img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" width="35"
+                                        alt="Instagram">
+                                </a>
+                            </div>
+
+                            <div style="font-size: 14px; color: #ffffff; line-height: 1.6; text-align: center;">
+                                <p style="margin: 5px 0; text-align: center;"><strong>Email:</strong> <a
+                                        href="mailto:support@theycal.me"
+                                        style="color: #ffffff; text-decoration: none;">support@theycal.me</a></p>
+                                <p style="margin: 5px 0; text-align: center;"><strong>Website:</strong> <a
+                                        href="{{ config('app.url') }}"
+                                        style="color: #ffffff; text-decoration: none;">{{ config('app.url') }}</a></p>
+                                <!-- <p style="margin-top: 10px; text-align: center;">
+                                    <strong>Office address:</strong><br>
+                                    165, Thiruganasamandar Street,<br>
+                                    Anna Nagar, Chennai, Tamil Nadu 600040
+                                </p> -->
+                                <p style="font-size: 12px; text-align: center; color: #cccccc; margin-top: 15px;">
+                                    © {{ date('Y') }} TheyCal. All rights reserved.
+                                </p>
+                            </div>
+                        </td>
+                    </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

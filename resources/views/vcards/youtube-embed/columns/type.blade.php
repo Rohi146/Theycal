@@ -1,0 +1,2 @@
+{{$row->type_name}}
+
